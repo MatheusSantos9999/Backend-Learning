@@ -1,0 +1,14 @@
+from extensions import *
+
+def main():
+    archive1 = DOC('Numbered Proof', 250000)
+    archive2 = PDF('Contract', 1000000)
+
+    open_archive(archive1)
+    print(archive1.full_name)
+
+    open_archive(archive2)
+    print(archive2.full_name)
+
+if __name__ == "__main__":
+    main()
