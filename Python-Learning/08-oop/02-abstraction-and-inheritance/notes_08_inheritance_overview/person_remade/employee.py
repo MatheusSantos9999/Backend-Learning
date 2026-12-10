@@ -13,6 +13,11 @@ class Employee(Person):
     Representa um funcionário, uma pessoa com um cargo e setor.
     """
     def __init__(self, name, age, position, sector):
+        """
+        Initializes the employee with personal details, position, and sector.
+
+        Inicializa o funcionário com dados pessoais, cargo e setor.
+        """
         super().__init__(name, age)
         self.position = position
         self.sector = sector

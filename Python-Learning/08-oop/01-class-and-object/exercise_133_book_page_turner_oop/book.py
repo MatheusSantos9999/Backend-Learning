@@ -15,7 +15,11 @@ class Book:
     """
 
     def __init__(self, title, pages):
+        """
+        Initializes the book with its title and total pages, starting on page 1.
 
+        Inicializa o livro com seu título e total de páginas, começando na página 1.
+        """
         self.title = title
         self.total_pages = pages
         self.current_page = 1

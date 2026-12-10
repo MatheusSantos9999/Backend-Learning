@@ -11,6 +11,11 @@ class Rating:
     Representa a avaliação de um estudante em uma matéria escolar, com uma nota protegida e validada por uma property.
     """
     def __init__(self, name, school_subject, grade = 0):
+        """
+        Initializes the rating with student name, school subject, and protected grade.
+
+        Inicializa a avaliação com nome do estudante, matéria escolar e nota protegida.
+        """
         self.name = name
         self.school_subject = school_subject
         self._grade = grade # Protected Attribute (#)
@@ -45,3 +50,5 @@ class Rating:
         Deleta a property grade. Atualmente não faz nada.
         """
         pass
+
+    

@@ -12,11 +12,15 @@ class Product:
     """
     Represents a product with a name and price, able to display a formatted price label.
 
-    Exibe um painel arredondado contendo o nome do produto e o preço formatado.
+    Representa um produto com nome e preço, capaz de exibir uma etiqueta de preço formatada.
     """
 
     def __init__(self, name, price):
+        """
+        Initializes the product with its name and price.
 
+        Inicializa o produto com seu nome e preço.
+        """
         self.name = name
         self.price = price
 

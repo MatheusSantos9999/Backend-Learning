@@ -14,7 +14,11 @@ class Pen:
     """
     
     def __init__(self, color):
+        """
+        Initializes the pen with a color, closed by default.
 
+        Inicializa a caneta com uma cor, fechada por padrão.
+        """
         self.color = color
         self.is_open = False
         self.line_breaker = 0

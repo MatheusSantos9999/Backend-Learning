@@ -12,7 +12,11 @@ class BankAccount:
     """
 
     def __init__(self, id, holder):
+        """
+        Initializes the bank account with public id, protected holder, and private zero balance.
 
+        Inicializa a conta bancária com id público, titular protegido e saldo privado zerado.
+        """
         self.id = id # public (+)
         self._holder = holder # protected (#)
         self.__balance = 0 # private (-)

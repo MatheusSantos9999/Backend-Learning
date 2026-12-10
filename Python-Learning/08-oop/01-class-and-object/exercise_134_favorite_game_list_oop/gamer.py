@@ -18,7 +18,11 @@ class Gamer:
     """
     
     def __init__(self, name, nickname):
+        """
+        Initializes the gamer with name, nickname, and an empty list of favorite games.
 
+        Inicializa o jogador com nome, apelido e uma lista vazia de jogos favoritos.
+        """
         self.name = name
         self.nickname = nickname
         self.games = []

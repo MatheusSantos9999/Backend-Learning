@@ -15,6 +15,11 @@ class Diary:
     """
 
     def __init__(self, diary_password):
+        """
+        Initializes the diary with an empty list of secrets and a stripped private password.
+
+        Inicializa o diário com uma lista vazia de segredos e uma senha privada sem espaços nas pontas.
+        """
         self.__secrets = []
         self.__password = diary_password.strip()
 

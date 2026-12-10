@@ -14,6 +14,11 @@ class Person:
     Representa uma pessoa genérica com nome e idade.
     """
     def __init__(self, name = "", age = 0):
+        """
+        Initializes the person with a name and age.
+
+        Inicializa a pessoa com nome e idade.
+        """
         self.name = name
         self.age = age
 
@@ -34,6 +39,11 @@ class Student(Person):
     Representa um estudante, uma pessoa matriculada em um curso e turma escolar.
     """
     def __init__(self, name, age, school_course, class_school):
+        """
+        Initializes the student with personal details, course, and school class.
+
+        Inicializa o estudante com dados pessoais, curso e turma escolar.
+        """
         super().__init__(name, age)
         self.school_course = school_course
         self.class_school = class_school
@@ -54,6 +64,11 @@ class Teacher(Person):
     Representa um professor, uma pessoa com uma especialidade e nível acadêmico.
     """
     def __init__(self, name, age, specialty, level):
+        """
+        Initializes the teacher with personal details, specialty, and academic level.
+
+        Inicializa o professor com dados pessoais, especialidade e nível acadêmico.
+        """
         super().__init__(name, age)
         self.specialty = specialty
         self.level = level
@@ -74,6 +89,11 @@ class Employee(Person):
     Representa um funcionário, uma pessoa com um cargo e setor.
     """
     def __init__(self, name, age, position, sector):
+        """
+        Initializes the employee with personal details, position, and sector.
+
+        Inicializa o funcionário com dados pessoais, cargo e setor.
+        """
         super().__init__(name, age)
         self.position = position
         self.sector = sector

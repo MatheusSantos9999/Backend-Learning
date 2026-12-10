@@ -1,5 +1,5 @@
 """
-Demonstrates a basic class with instance attributes and methods, using a Grasshoper example.
+Demonstrates a basic class with instance attributes and methods, using a Grasshopper example.
 
 Demonstra uma classe básica com atributos e métodos de instância, usando um exemplo de Gafanhoto.
 """
@@ -7,16 +7,36 @@ Demonstra uma classe básica com atributos e métodos de instância, usando um e
 # Class Declaration
 
 class Grasshopper:
+    """
+    Represents a grasshopper with a name and age, supporting birthdays and status messages.
+
+    Representa um gafanhoto com nome e idade, suportando aniversários e mensagens de status.
+    """
     def __init__(self): # Constructor Method
+        """
+        Initializes the grasshopper with default empty name and zero age.
+
+        Inicializa o gafanhoto com nome vazio e idade zero por padrão.
+        """
         # Instance Attributes
         self.name = ''
         self.age = 0
 
     # Instance Methods
     def birthday(self):
+        """
+        Increases the grasshopper's age by one year.
+
+        Aumenta a idade do gafanhoto em um ano.
+        """
         self.age += 1
 
     def message(self):
+        """
+        Returns a message introducing the grasshopper's name and age.
+
+        Retorna uma mensagem apresentando o nome e a idade do gafanhoto.
+        """
         return f"\n{self.name} is a grasshopper and is {self.age} years old. "
 
 # Object Declaration

@@ -9,7 +9,11 @@ from rich import inspect
 
 
 def main():
+   """
+   Creates a Password instance, stores a hashed password, validates it, and prints the hash.
 
+   Cria uma instância de Password, armazena uma senha em hash, valida-a e imprime o hash.
+   """
    credential = Password()
    credential.password = 'Fart'
 

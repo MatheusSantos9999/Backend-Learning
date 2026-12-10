@@ -15,6 +15,11 @@ class BankAccount:
     Representa uma conta bancária com id e titular protegidos, saldo privado, e um hash protegido por senha.
     """
     def __init__(self, account_id:int, name:str = None, balance:float = 0, key:str = None):
+        """
+        Initializes the bank account with id, holder name, balance, and a SHA-256 hashed password.
+
+        Inicializa a conta bancária com id, nome do titular, saldo e uma senha com hash SHA-256.
+        """
         self._id = account_id # Protected (#)
         self._holder = name # Protected (#)
         self.__balance = balance # Private (-)
@@ -65,6 +70,11 @@ class BankAccount:
 
         
     def __str__(self):
+        """
+        Returns a string representation of the account's internal attribute dictionary.
+
+        Retorna uma representação em string do dicionário de atributos internos da conta.
+        """
         return f'Current status: {self.__dict__}'
 
     
@@ -124,3 +134,5 @@ class BankAccount:
 
         else:
             print('Invalid Password. Name cannot be changed')
+
+            

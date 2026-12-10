@@ -16,6 +16,11 @@ class Character(ABC):
     Representa um personagem de RPG abstrato, exigindo que as subclasses implementem a cura.
     """
     def __init__(self, name = '', life = 0):
+        """
+        Initializes the RPG character with a name, life points, strength, and attack list.
+
+        Inicializa o personagem de RPG com nome, pontos de vida, força e lista de ataques.
+        """
         self.name = name
         self.life = life
         self.strength = 0
@@ -95,10 +100,20 @@ class Warrior(Character):
     Representa um guerreiro, um lutador físico que se cura aplicando uma bandagem.
     """
     def __init__(self, name = '', life = 0):
+        """
+        Initializes the warrior with name, life points, and physical attacks.
+
+        Inicializa o guerreiro com nome, pontos de vida e ataques físicos.
+        """
         super().__init__(name, life)
         self.attacks = ["Punch", "Axe Attack", "Flying Kick"]
 
     def heal(self):
+        """
+        Heals the warrior by a random amount using a bandage.
+
+        Cura o guerreiro em uma quantidade aleatória usando uma bandagem.
+        """
         factor = random.randint(0, 100)
         self.life += factor
         rich.print(f'A warrior applied a bandage and recovered {factor} health points') 
@@ -111,11 +126,21 @@ class Wizard(Character):
     Representa um mago, um usuário de magia que se cura conjurando um feitiço de cura.
     """
     def __init__(self, name = '', life = 0):
+        """
+        Initializes the wizard with name, life points, and magical attacks.
+
+        Inicializa o mago com nome, pontos de vida e ataques mágicos.
+        """
         super().__init__(name, life)
         self.attacks = ["Fire ball", "Light magic", "Static Magic"]
         
 
     def heal(self):
+        """
+        Heals the wizard by a random amount using a healing spell.
+
+        Cura o mago em uma quantidade aleatória usando um feitiço de cura.
+        """
         factor = random.randint(0, 100)
         self.life += factor
         rich.print(f'A wizard cast a healing spell and recovered {factor} health points') 

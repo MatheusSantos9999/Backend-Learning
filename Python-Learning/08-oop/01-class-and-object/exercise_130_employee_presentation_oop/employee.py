@@ -19,20 +19,23 @@ class Employee:
     company = 'Curso em video'
 
     def __init__(self, name, job_title, company_sector):
-        #Instance Attributes
+        """
+        Initializes the employee with name, job title, and company sector.
+
+        Inicializa o funcionário com nome, cargo e setor da empresa.
+        """
+        # Instance Attributes
         self.name = name
         self.job_title = job_title
         self.company_sector = company_sector
 
     def presentation(self) -> str:
+        """
+        Returns a formatted introduction message for the employee.
 
-         """
-         Returns a formatted introduction message for the employee.
-
-         Retorna uma mensagem de apresentação formatada do funcionário
-         """
-    
-         return f'\n:handshake: hello my name is [blue]{self.name}[/], I am a {self.job_title} from the sector of {self.company_sector} at {self.__class__.company}'
+        Retorna uma mensagem de apresentação formatada do funcionário.
+        """
+        return f'\n:handshake: hello my name is [blue]{self.name}[/], I am a {self.job_title} from the sector of {self.company_sector} at {self.__class__.company}'
     
         
 mary = Employee('Mary', 'programmer', 'IT')

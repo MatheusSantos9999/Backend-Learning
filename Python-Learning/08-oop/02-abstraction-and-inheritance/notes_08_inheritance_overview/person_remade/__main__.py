@@ -11,6 +11,11 @@ from teacher import Teacher
 
 
 def main():
+    """
+    Instantiates Student, Teacher, and Employee from separate modules and inspects them.
+
+    Instancia Student, Teacher e Employee de módulos separados e os inspeciona.
+    """
     student = Student("Joseph", 17, "computer course", "IT01")
     student.have_birthday()
     student.register()

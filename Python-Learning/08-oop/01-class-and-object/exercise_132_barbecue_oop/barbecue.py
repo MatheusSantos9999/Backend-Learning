@@ -19,10 +19,20 @@ class Barbecue:
     price_kg:float = 26.20
 
     def __init__(self, message, people_number):
+        """
+        Initializes the barbecue event with a title message and guest count.
+
+        Inicializa o evento de churrasco com uma mensagem de título e o número de convidados.
+        """
         self.message = message
         self.people_number = people_number
         
     def __str__(self):
+        """
+        Returns a readable description of the barbecue event and its guest count.
+
+        Retorna uma descrição legível do evento de churrasco e seu número de convidados.
+        """
         return f'This is {self.message} and has {self.people_number} guests participating'
 
     def calculate_meat_quantity(self) -> float:

@@ -12,6 +12,11 @@ class Thermostat:
     """
 
     def __init__(self):
+        """
+        Initializes the thermostat with a default private temperature of 24 degrees.
+
+        Inicializa o termostato com uma temperatura privada padrão de 24 graus.
+        """
         self.__temperature = 24
 
     @property

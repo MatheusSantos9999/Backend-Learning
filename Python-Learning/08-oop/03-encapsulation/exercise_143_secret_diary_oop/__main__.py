@@ -9,7 +9,11 @@ from rich import print
 
 
 def main():
+    """
+    Creates a Diary instance, writes entries, and reads them using the password.
 
+    Cria uma instância de Diary, escreve anotações e as lê usando a senha.
+    """
     diary = Diary('Apple')
     diary.write('Hello World')
     diary.write('Yoo Chill')

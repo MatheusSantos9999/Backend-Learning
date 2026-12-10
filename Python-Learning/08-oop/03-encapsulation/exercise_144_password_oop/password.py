@@ -14,6 +14,11 @@ class Password:
     Representa uma senha em hash, validando tentativas sem nunca expor o texto original.
     """
     def __init__(self):
+        """
+        Initializes the password manager with an empty private hash.
+
+        Inicializa o gerenciador de senha com um hash privado vazio.
+        """
         self.__hash = None
 
 

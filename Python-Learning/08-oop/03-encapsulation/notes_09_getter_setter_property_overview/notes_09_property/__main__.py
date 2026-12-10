@@ -9,6 +9,11 @@ from rich import print, inspect
 
 
 def main():
+    """
+    Creates a Rating instance, sets the grade via the property, and inspects the object.
+
+    Cria uma instância de Rating, define a nota através da property e inspeciona o objeto.
+    """
     test = Rating('Peter', 'Mathematics')
     test.grade = 10
     print(f'Student: {test.name}, Grade: {test.grade}, School Subject: {test.school_subject}')
@@ -16,3 +21,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+    

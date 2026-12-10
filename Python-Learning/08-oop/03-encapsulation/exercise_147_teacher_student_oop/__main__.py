@@ -9,6 +9,11 @@ from rich import inspect
 
 
 def main():
+    """
+    Creates Student instances, tests course assignment, and inspects their attributes and methods.
+
+    Cria instâncias de Student, testa a atribuição de curso e inspeciona seus atributos e métodos.
+    """
     student1 = Student('Mary', 2003, 'ADM')
     student1.add_course('ADM')
     student1.course = 'ADM'
@@ -19,3 +24,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+    

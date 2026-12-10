@@ -8,6 +8,11 @@ from brazilian_employee_salary import *
 
 
 def main():
+    """
+    Creates MonthlyEmployee and HourlyEmployee instances, calculates their salaries, and displays the analysis.
+
+    Cria instâncias de MonthlyEmployee e HourlyEmployee, calcula seus salários e exibe a análise.
+    """
     employee1 = MonthlyEmployee('Matheus', 6500)
     employee1.salary_calculation()
     employee1.analyze_salary()

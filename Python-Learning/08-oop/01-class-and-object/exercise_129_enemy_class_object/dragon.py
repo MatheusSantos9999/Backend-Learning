@@ -6,13 +6,17 @@ Cria uma classe Dragão com atributos e métodos para exibir suas informações 
 
 class Dragon:
     """
-    Represents an enemy dragon with a combat stats and abilities.
-    
+    Represents an enemy dragon with combat stats and abilities.
+
     Representa um dragão inimigo com estatísticas de combate e habilidades.
     """
-    def __init__(self, name, health, damage, vision, attack, flight): 
+    def __init__(self, name, health, damage, vision, attack, flight):
+        """
+        Initializes the dragon with its name, combat stats, and abilities.
+
+        Inicializa o dragão com seu nome, estatísticas de combate e habilidades.
+        """
         # Attributes receive the parameters passed in
-        # Os atributos recebem os parâmetros passados
         self.name = name
         self.health = health
         self.damage = damage
@@ -20,11 +24,21 @@ class Dragon:
         self.attack = attack
         self.flight = flight
 
-    #Métodos
+    # Methods
     def info(self):
+        """
+        Returns a summary of the dragon's name, health, and damage.
+
+        Retorna um resumo com o nome, vida e dano do dragão.
+        """
         return f'{self.name} has: {self.health} hp, {self.damage} damage'
     
     def status(self):
+        """
+        Returns a summary of the dragon's active abilities.
+
+        Retorna um resumo das habilidades ativas do dragão.
+        """
         return f'vision: {self.vision}, attack: {self.attack}, flight: {self.flight}'
     
 

@@ -14,6 +14,11 @@ class Person(ABC): # Now it's an abstract class
     Representa uma pessoa abstrata, exigindo que as subclasses implementem study.
     """
     def __init__(self, name = "", age = 0):
+        """
+        Initializes the abstract person with a name and age.
+
+        Inicializa a pessoa abstrata com nome e idade.
+        """
         self.name = name
         self.age = age
 
@@ -42,6 +47,11 @@ class Student(Person):
     Representa um estudante, uma pessoa matriculada em um curso e turma escolar.
     """
     def __init__(self, name, age, school_course, class_school):
+        """
+        Initializes the student with personal details, course, and school class.
+
+        Inicializa o estudante com dados pessoais, curso e turma escolar.
+        """
         super().__init__(name, age)
         self.school_course = school_course
         self.class_school = class_school
@@ -55,6 +65,11 @@ class Student(Person):
         print(f'The student {self.name} did the register')
 
     def study(self):
+        """
+        Implements the abstract study method for a student.
+
+        Implementa o método abstrato study para um estudante.
+        """
         pass
 
 
@@ -65,6 +80,11 @@ class Teacher(Person):
     Representa um professor, uma pessoa com uma especialidade e nível acadêmico.
     """
     def __init__(self, name, age, specialty, level):
+        """
+        Initializes the teacher with personal details, specialty, and academic level.
+
+        Inicializa o professor com dados pessoais, especialidade e nível acadêmico.
+        """
         super().__init__(name, age)
         self.specialty = specialty
         self.level = level
@@ -78,6 +98,11 @@ class Teacher(Person):
         print(f'Teacher {self.name} begins teaching')
 
     def study(self):
+        """
+        Implements the abstract study method for a teacher.
+
+        Implementa o método abstrato study para um professor.
+        """
         pass
 
 
@@ -88,6 +113,11 @@ class Employee(Person):
     Representa um funcionário, uma pessoa com um cargo e setor.
     """
     def __init__(self, name, age, position, sector):
+        """
+        Initializes the employee with personal details, position, and sector.
+
+        Inicializa o funcionário com dados pessoais, cargo e setor.
+        """
         super().__init__(name, age)
         self.position = position
         self.sector = sector
@@ -101,5 +131,10 @@ class Employee(Person):
         print(f'{self.name} just clocked in')
 
     def study(self):
+        """
+        Implements the abstract study method for an employee.
+
+        Implementa o método abstrato study para um funcionário.
+        """
         pass
 

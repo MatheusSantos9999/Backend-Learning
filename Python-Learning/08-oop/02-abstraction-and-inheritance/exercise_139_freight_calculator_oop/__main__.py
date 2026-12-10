@@ -10,6 +10,11 @@ from rich.table import Table
 
 
 def main():
+    """
+    Calculates freight rates for each transport type and prints them in a rich table.
+
+    Calcula as tarifas de frete para cada tipo de transporte e as imprime em uma tabela rich.
+    """
     distance = 60
    
     delivery = [Motorcycle(distance), Truck(distance), Drone(distance)]

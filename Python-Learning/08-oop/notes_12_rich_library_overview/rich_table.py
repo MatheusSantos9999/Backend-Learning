@@ -1,3 +1,9 @@
+"""
+Demonstrates creating and printing a formatted price table using rich.table.Table.
+
+Demonstra a criação e impressão de uma tabela de preços formatada usando rich.table.Table.
+"""
+
 import rich
 from rich.table import Table
 

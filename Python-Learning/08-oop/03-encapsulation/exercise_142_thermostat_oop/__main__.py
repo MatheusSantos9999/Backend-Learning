@@ -9,6 +9,11 @@ from rich import print, inspect
 
 
 def main():
+    """
+    Creates a Thermostat instance, sets its temperature, and prints the formatted value.
+
+    Cria uma instância de Thermostat, define sua temperatura e imprime o valor formatado.
+    """
     thermostat = Thermostat()
     thermostat.temperature = 21.3
 

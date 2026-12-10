@@ -15,6 +15,11 @@ class Person(ABC):
     Representa uma pessoa abstrata com nome e ano de nascimento validado, calculando a idade automaticamente.
     """
     def __init__(self, name:str, birth:int):
+        """
+        Initializes the person with a name and a validated birth year.
+
+        Inicializa a pessoa com um nome e um ano de nascimento validado.
+        """
         self._name = name
         self._birth = None
         self.birth = birth
@@ -71,6 +76,11 @@ class Student(Person):
     official_courses = ['ACCT', 'BS', 'ADM', 'ENG']
 
     def __init__(self, name:str, birth:int, course):
+        """
+        Initializes the student with name, birth year, and a validated official course.
+
+        Inicializa o estudante com nome, ano de nascimento e um curso oficial validado.
+        """
         super().__init__(name, birth)
 
         self._course = None

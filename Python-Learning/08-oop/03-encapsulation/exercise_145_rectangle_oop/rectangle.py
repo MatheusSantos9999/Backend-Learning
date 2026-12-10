@@ -11,6 +11,11 @@ class Rectangle:
     Representa um retângulo, validando sua base e altura, calculando sua área e bloqueando alterações diretas na área. 
     """
     def __init__(self, base = 1, height = 1):
+        """
+        Initializes the rectangle with validated base and height values.
+
+        Inicializa o retângulo com valores validados de base e altura.
+        """
         self._base = None
         self._height = None
         self._area = None

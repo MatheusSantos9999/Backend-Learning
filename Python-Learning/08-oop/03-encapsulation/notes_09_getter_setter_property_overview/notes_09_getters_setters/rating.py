@@ -1,7 +1,7 @@
 """
 Demonstrates the traditional getter/setter pattern using explicit get_grade() and set_grade() methods.
 
-Demonstra o padrão tradicional de getter/setter usando métodos explícitos get_grade() e set_grade()
+Demonstra o padrão tradicional de getter/setter usando métodos explícitos get_grade() e set_grade().
 """
 
 class Rating:
@@ -11,6 +11,11 @@ class Rating:
     Representa a avaliação de um estudante em uma matéria escolar, com uma nota protegida validada por métodos setter.
     """
     def __init__(self, name, school_subject, grade = 0):
+        """
+        Initializes the rating with student name, school subject, and protected grade.
+
+        Inicializa a avaliação com nome do estudante, matéria escolar e nota protegida.
+        """
         self.name = name
         self.school_subject = school_subject
         self._grade = grade # Protected Attribute
@@ -34,3 +39,4 @@ class Rating:
             self._grade = value
         else:
             print('Invalid Grade')
+

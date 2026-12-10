@@ -9,6 +9,11 @@ from person import Student, Teacher, Employee
 
 
 def main():
+    """
+    Instantiates Student, Teacher, and Employee objects and inspects their attributes and methods.
+
+    Instancia objetos Student, Teacher e Employee e inspeciona seus atributos e métodos.
+    """
     student = Student("Joseph", 17, "computer course", "IT01")
     student.have_birthday()
     student.register()

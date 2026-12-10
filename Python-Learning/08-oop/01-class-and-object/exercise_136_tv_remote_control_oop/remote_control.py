@@ -21,6 +21,11 @@ class RemoteControl:
     max_volume:int = 5
 
     def __init__(self, channel = 1, volume = 2):
+        """
+        Initializes the remote control with a starting channel, volume, and power state off.
+
+        Inicializa o controle remoto com canal e volume iniciais e estado de energia desligado.
+        """
         self.current_channel:int = channel
         self.current_volume:int = volume
         self.is_on:bool = False

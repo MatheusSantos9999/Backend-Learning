@@ -8,6 +8,11 @@ from rectangle import Rectangle
 
 
 def main():
+    """
+    Creates a Rectangle instance, updates its dimensions, and prints its measures.
+
+    Cria uma instância de Rectangle, atualiza suas dimensões e imprime suas medidas.
+    """
     rectangle = Rectangle()
 
     try:

@@ -14,6 +14,11 @@ class HotDrinks(ABC):
     """
 
     def __init__(self):
+        """
+        Initializes the abstract hot drink base instance.
+
+        Inicializa a instância base da bebida quente abstrata.
+        """
         pass
 
     def prepare(self):
@@ -64,14 +69,27 @@ class Coffee(HotDrinks):
     Representa um café, preparado passando água pressurizada pelo café moído.
     """
     def __init__(self):
+        """
+        Initializes a Coffee instance.
+
+        Inicializa uma instância de Coffee.
+        """
         pass
 
     def mix(self):
+        """
+        Returns the mixing step for brewing coffee.
 
+        Retorna o passo de mistura para preparar o café.
+        """
         return f'\n2. Passing pressurized water through the ground coffee'
 
     def serve(self):
-        
+        """
+        Returns the serving step for coffee.
+
+        Retorna o passo de serviço para o café.
+        """
         return f'\n3. Serving in a small cup'
 
 
@@ -82,14 +100,27 @@ class Tea(HotDrinks):
     Representa um chá, preparado mergulhando um sachê de ervas na água quente.
     """
     def __init__(self):
+        """
+        Initializes a Tea instance.
+
+        Inicializa uma instância de Tea.
+        """
         pass
 
     def mix(self):
+        """
+        Returns the mixing step for steeping tea.
 
+        Retorna o passo de mistura para preparar o chá.
+        """
         return f'\n2. Dipping the herbal sachet into the water'
 
     def serve(self):
-        
+        """
+        Returns the serving step for tea.
+
+        Retorna o passo de serviço para o chá.
+        """
         return f'\n3. Serving in a porcelain mug with lemon'
 
 
@@ -100,14 +131,27 @@ class Milk(HotDrinks):
     Representa leite vaporizado, preparado passando vapor pressurizado por ele e despejando sobre o café.
     """
     def __init__(self):
+        """
+        Initializes a Milk instance.
+
+        Inicializa uma instância de Milk.
+        """
         pass
 
     def mix(self):
+        """
+        Returns the mixing step for steaming milk.
 
+        Retorna o passo de mistura para vaporizar o leite.
+        """
         return f'\n2. Passing pressurized steam through the steam wand'
 
     def serve(self):
-        
+        """
+        Returns the serving step for steamed milk.
+
+        Retorna o passo de serviço para o leite vaporizado.
+        """
         return f'\n3. Pouring into the large mug, which already has coffee in it'
 
     

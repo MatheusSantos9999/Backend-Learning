@@ -15,6 +15,11 @@ class Student(Person):
     Representa um estudante, uma pessoa matriculada em um curso e turma escolar.
     """
     def __init__(self, name, age, school_course, class_school):
+        """
+        Initializes the student with personal details, course, and school class.
+
+        Inicializa o estudante com dados pessoais, curso e turma escolar.
+        """
         super().__init__(name, age)
         self.school_course = school_course
         self.class_school = class_school

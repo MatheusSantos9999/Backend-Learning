@@ -18,6 +18,11 @@ class Employee(ABC):
     inss:float = 7.5
 
     def __init__(self, name = '', gross_salary = 0, wage = 0):
+        """
+        Initializes the employee with a name, gross salary, and net wage.
+
+        Inicializa o funcionário com nome, salário bruto e salário líquido.
+        """
         self.name = name
         self.gross_salary = gross_salary
         self.wage = wage
@@ -50,12 +55,22 @@ class HourlyEmployee(Employee):
     Representa um funcionário pago por hora, com salário calculado a partir da taxa horária e horas trabalhadas.
     """
     def __init__(self, name, hourly_rate = 7.37, hours_worked = 220):
+        """
+        Initializes the hourly employee with name, hourly rate, and hours worked.
+
+        Inicializa o funcionário horista com nome, taxa horária e horas trabalhadas.
+        """
         super().__init__(name)
 
         self.hourly_rate = hourly_rate
         self.hours_worked = hours_worked
 
     def salary_calculation(self):
+        """
+        Calculates gross salary from hours worked and applies the INSS deduction to obtain net wage.
+
+        Calcula o salário bruto a partir das horas trabalhadas e aplica o desconto do INSS para obter o salário líquido.
+        """
         self.gross_salary = self.hourly_rate * self.hours_worked
         deduction = self.gross_salary * (self.inss / 100)
         self.wage = self.gross_salary - deduction
@@ -69,9 +84,19 @@ class MonthlyEmployee(Employee):
     Representa um funcionário que recebe um salário bruto mensal fixo, com padrão igual ao salário mínimo.
     """
     def __init__(self, name, gross_salary = Employee.min_wage):
+        """
+        Initializes the monthly employee with name and monthly gross salary.
+
+        Inicializa o funcionário mensalista com nome e salário bruto mensal.
+        """
         super().__init__(name, gross_salary)
        
     def salary_calculation(self):
+        """
+        Applies the INSS deduction to the monthly gross salary to calculate net wage.
+
+        Aplica o desconto do INSS ao salário bruto mensal para calcular o salário líquido.
+        """
         deduction = self.gross_salary * (self.inss / 100)
         self.wage = self.gross_salary - deduction
         

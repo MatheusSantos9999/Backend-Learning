@@ -14,6 +14,11 @@ class Teacher(Person):
     Representa um professor, uma pessoa com uma especialidade e nível acadêmico.
     """
     def __init__(self, name, age, specialty, level):
+        """
+        Initializes the teacher with personal details, specialty, and academic level.
+
+        Inicializa o professor com dados pessoais, especialidade e nível acadêmico.
+        """
         super().__init__(name, age)
         self.specialty = specialty
         self.level = level
