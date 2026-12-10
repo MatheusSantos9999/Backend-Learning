@@ -1,0 +1,4 @@
+{
+  "username": "example_user",
+  "password": "salt_hex:pbkdf2_sha256_hash_hex"
+}
