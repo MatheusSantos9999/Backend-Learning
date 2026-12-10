@@ -1,52 +1,60 @@
-""" Validates that the user enters a valid integer and a valid float, retrying until they succeed """
+"""
+Validates that the user enters a valid integer and a valid float, retrying until they succeed.
+
+Valida se o usuário digitou um número inteiro e um número decimal válidos, tentando novamente até obter sucesso.
+"""
+
 
 def read_int(prompt):
-   """
-   Validates and reads an integer entered by the user, retrying until a valid one is entered.
+    """
+    Validates and reads an integer entered by the user, retrying until a valid one is entered.
 
-   Args:
-      prompt (str): The text displayed when asking the user for input.
-   
-   Returns:
-      int: The valid integer entered by the user.
-   """
+    Valida e lê um número inteiro digitado pelo usuário, repetindo até que um valor válido seja informado.
 
-   while True:
-    try:
-        integer_number = int(input(prompt))
-        break
+    Args:
+        prompt (str): The text displayed when asking the user for input.
 
-    except KeyboardInterrupt:
-        print('The user stopped the program unexpectedly')
+    Returns:
+        int: The valid integer entered by the user.
+    """
+    while True:
+        try:
+            integer_number = int(input(prompt))
+            break
 
-    except ValueError:
-        print('You entered an invalid value, please try again')
+        except KeyboardInterrupt:
+            print('The user stopped the program unexpectedly')
 
-   return integer_number
+        except ValueError:
+            print('You entered an invalid value, please try again')
+
+    return integer_number
+
 
 def read_float(prompt):
-   """
-   Validates and reads a float entered by the user, retrying until a valid one is entered.
+    """
+    Validates and reads a float entered by the user, retrying until a valid one is entered.
 
-   Args:
-      prompt (str): The text displayed when asking the user for input.
+    Valida e lê um número decimal digitado pelo usuário, repetindo até que um valor válido seja informado.
 
-   Returns:
-      float: The valid float entered by the user.
-   """
+    Args:
+        prompt (str): The text displayed when asking the user for input.
 
-   while True:
-      try:
-        float_number = float(input(prompt))
-        break
-      
-      except KeyboardInterrupt:
-         print('The user stopped the program unexpectedly')
+    Returns:
+        float: The valid float entered by the user.
+    """
+    while True:
+        try:
+            float_number = float(input(prompt))
+            break
 
-      except ValueError:
-         print('You entered an invalid value, please try again')
+        except KeyboardInterrupt:
+            print('The user stopped the program unexpectedly')
 
-   return float_number
+        except ValueError:
+            print('You entered an invalid value, please try again')
+
+    return float_number
 
 
 int_prompt = '\nEnter an integer number: '

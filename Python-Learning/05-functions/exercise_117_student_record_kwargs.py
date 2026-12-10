@@ -1,23 +1,33 @@
-""" Registers students with their grades using **kwargs and calculates their pass/fail status"""
+"""
+Registers students with their grades using **kwargs and calculates their pass/fail status.
+
+Registra alunos com suas notas usando **kwargs e calcula a média e a situação de aprovação.
+"""
 
 import os
+
 
 def clear_screen():
     """
     Clears the terminal screen.
+
+    Limpa a tela do terminal.
 
     Returns:
         None
     """
     os.system('cls' if os.name == 'nt' else 'clear')
 
+
 def student_record(**kwargs):
     """
     Builds a student record dictionary and calculates their average and status.
-    
+
+    Constrói um dicionário de registro do aluno e calcula sua média e situação.
+
     Args:
         **kwargs: Arbitrary keyword arguments, expected to include 'student', 'first_grade' and 'second_grade'.
-    
+
     Returns:
         dict: The student record including the calculated average and status.
     """
@@ -28,6 +38,7 @@ def student_record(**kwargs):
     kwargs['status'] = 'Passed' if average >= 6.0 else 'Failed'
 
     return kwargs
+
 
 school_data = []
 
@@ -48,8 +59,8 @@ while True:
     school_data.append(current_record)
 
     while True:
-        keep_going = str(input('\nEnter [s] to continue and [n] to stop: ')).lower().strip()
-        if keep_going in 'sn':
+        keep_going = str(input('\nEnter [y] to continue and [n] to stop: ')).lower().strip()
+        if keep_going in 'yn':
             break
     if keep_going == 'n':
         break

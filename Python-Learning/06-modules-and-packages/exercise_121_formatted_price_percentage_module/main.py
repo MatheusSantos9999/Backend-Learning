@@ -1,4 +1,8 @@
-""" Imports a custom module to increase, decrease, double and halve a formatted price entered by the user """
+"""
+Imports a custom module to increase, decrease, double, and halve a formatted price entered by the user.
+
+Importa um módulo personalizado para aumentar, diminuir, dobrar e dividir pela metade um preço formatado informado pelo usuário.
+"""
 
 import currency_functions_formatted
 

@@ -1,4 +1,8 @@
-""" Imports a custom module to display a formatted summary table of a price and its variations """
+"""
+Imports a custom module to display a formatted summary table of a price and its variations.
+
+Importa um módulo personalizado para exibir uma tabela de resumo formatada de um preço e suas variações.
+"""
 
 import price_data_functions
 

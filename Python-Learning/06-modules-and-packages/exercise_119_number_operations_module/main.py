@@ -1,4 +1,8 @@
-""" Imports a custom module to calculate the factorial, double and triple of a number entered by the user """
+"""
+Imports a custom module to calculate the factorial, double, and triple of a number entered by the user.
+
+Importa um módulo personalizado para calcular o fatorial, o dobro e o triplo de um número informado pelo usuário.
+"""
 
 import useful_functions
 

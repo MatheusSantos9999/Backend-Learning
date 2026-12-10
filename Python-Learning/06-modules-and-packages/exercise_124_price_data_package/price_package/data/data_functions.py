@@ -1,11 +1,17 @@
-""" Provides a function to display a formatted summary table of a price and its variations """
+"""
+Provides a function to display a formatted summary table of a price and its variations.
+
+Fornece uma função para exibir uma tabela de resumo formatada de um preço e suas variações.
+"""
 
 from ..calculations import calculation_functions
 
-def data_table(price, increase_percentage, decrease_percentage):
 
+def data_table(price, increase_percentage, decrease_percentage):
     """
     Creates a table containing the complete summary of a value.
+
+    Cria e exibe uma tabela contendo o resumo completo de um valor.
 
     Args:
         price (float): The original value.
@@ -13,7 +19,7 @@ def data_table(price, increase_percentage, decrease_percentage):
         decrease_percentage (int): The percentage of decrease.
 
     Returns:
-        None: Prints the table directly to the screen
+        None: Prints the table directly to the screen.
     """
 
 

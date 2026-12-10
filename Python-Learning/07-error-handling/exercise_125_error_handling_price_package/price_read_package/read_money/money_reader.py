@@ -1,4 +1,8 @@
-""" Provides functions to read and validate user input for prices, percentages and display options, handling errors """
+"""
+Provides functions to read and validate user input for prices, percentages, and display options, handling errors.
+
+Fornece funções para ler e validar entradas do usuário para preços, porcentagens e opções de exibição, tratando erros.
+"""
 
 import os
 import sys
@@ -9,6 +13,8 @@ def clear_screen():
     """
     Clears the terminal screen.
 
+    Limpa a tela do terminal.
+
     Returns:
         None
     """
@@ -17,7 +23,9 @@ def clear_screen():
 
 def read_money(price_prompt, increase_prompt, decrease_prompt, condition_prompt):
     """
-    Reads and validates the price, percentages and display option entered by the user, handling errors.
+    Reads and validates the price, percentages, and display option entered by the user, handling errors.
+
+    Lê e valida o preço, as porcentagens e a opção de exibição informados pelo usuário, tratando erros.
 
     Args:
         price_prompt (str): Text displayed when asking the user for the price.
@@ -26,7 +34,7 @@ def read_money(price_prompt, increase_prompt, decrease_prompt, condition_prompt)
         condition_prompt (str): Text displayed when asking the user whether numbers should use a comma or a period.
 
     Returns:
-        None 
+        None
     """
     
     while True:

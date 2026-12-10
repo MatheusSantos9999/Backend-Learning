@@ -1,8 +1,12 @@
-""" Slices part of a string and replaces a word within it """
+"""
+Slices part of a string and replaces a word within it.
 
-sentence = 'curso em vídeo python'
+Fatia parte de uma string e substitui uma palavra dentro dela.
+"""
+
+sentence = 'python video course'
 
 print(sentence[0:6])
 
 
-sentence = sentence.replace('python','android')
+sentence = sentence.replace('python', 'android')

@@ -1,14 +1,20 @@
+"""
+Study notes covering Python functions without return values, parameters, *args, and list manipulation.
+
+Anotações de estudo sobre funções em Python sem valor de retorno, parâmetros, *args e manipulação de listas.
+"""
+
 '''
-#def showLine():
+# def show_line():
     """
     Prints a line of dashes.
 
     Returns:
         None
     """
-    #print('--------------')
+    # print('--------------')
 
-#showLine()
+# show_line()
 
 def message(msg):
     """
@@ -16,7 +22,7 @@ def message(msg):
 
     Args:
         msg (str): The message to display.
-    
+
     Returns:
         None
     """
@@ -25,8 +31,8 @@ def message(msg):
     print('------------------')
 
 
-#msg = input('\nEnter a message: ')
-#message(msg)
+# msg = input('\nEnter a message: ')
+# message(msg)
 message('Student system')
 
 def add(a, b):
@@ -36,7 +42,7 @@ def add(a, b):
     Args:
         a (int): The first number.
         b (int): The second number.
-    
+
     Returns:
         None
     """
@@ -46,23 +52,23 @@ def add(a, b):
 value1 = int(input('\nEnter the first value of the sum: '))
 value2 = int(input('\nEnter the second value of the sum: '))
 
-add(b = value1,a = value2)
+add(b=value1, a=value2)
 
 def counter(*num):
     """
     Displays all the numbers received as arguments.
 
     Args:
-    *num (int): A variable number of integer arguments.
+        *num (int): A variable number of integer arguments.
 
     Returns:
         None
     """
     print(num)
 
-counter(2,3,4)
-counter(2,5,5,5)
-counter(7,7,7,7,7)
+counter(2, 3, 4)
+counter(2, 5, 5, 5)
+counter(7, 7, 7, 7, 7)
 
 def double(lst):
     """
@@ -80,7 +86,7 @@ def double(lst):
         pos += 1
     print(lst)
 
-values = [7,3,2,1,4]
+values = [7, 3, 2, 1, 4]
 double(values)
 
 values.sort(reverse=True)
@@ -93,7 +99,7 @@ def sum_all(*values):
 
     Args:
         *values (int): A variable number of integer arguments.
-    
+
     Returns:
         None
     """
@@ -103,10 +109,9 @@ def sum_all(*values):
     print(f'The sum of all values is {s}')
 
 i = 0
-for i in range (1,100):
+for i in range(1, 100):
     i += 1
 sum_all(i)
-
 
 
 def greet(*names):
@@ -122,6 +127,7 @@ def greet(*names):
     for name in names:
         print(f'Hello, {name}')
 
-guests = ['Alice', 'Bob', 'Caio']
-greet(*guests) 
+guests = ['Alice', 'Bob', 'Charlie']
+greet(*guests)
 '''
+

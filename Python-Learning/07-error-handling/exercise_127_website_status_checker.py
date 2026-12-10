@@ -1,9 +1,13 @@
-""" Checks whether a website is online, handling different types of connection errors """
+"""
+Checks whether a website is online, handling different types of connection errors.
+
+Verifica se um site está online, tratando diferentes tipos de erros de conexão.
+"""
 
 import requests
 
 try:
-    response = requests.get('https://pudim.com.br/')
+    response = requests.get('https://example.com/')
 
     if response.status_code == 200:
         print('The website is online')

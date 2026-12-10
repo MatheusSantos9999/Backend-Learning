@@ -1,4 +1,8 @@
-""" Imports a custom module to increase, decrease, double and halve a price entered by the user """
+"""
+Imports a custom module to increase, decrease, double, and halve a price entered by the user.
+
+Importa um módulo personalizado para aumentar, diminuir, dobrar e dividir pela metade um preço informado pelo usuário.
+"""
 
 import currency_functions
 

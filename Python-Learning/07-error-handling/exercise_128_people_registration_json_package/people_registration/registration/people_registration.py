@@ -1,4 +1,8 @@
-""" Provides the main registration menu loop, allowing the user to view, register, and exit """
+"""
+Provides the main registration menu loop, allowing the user to view, register, and exit.
+
+Fornece o loop principal do menu de cadastro, permitindo ao usuário visualizar, cadastrar e sair.
+"""
 
 import os
 import sys
@@ -9,21 +13,23 @@ def clear_screen():
     """
     Clears the terminal screen.
 
+    Limpa a tela do terminal.
+
     Returns:
         None
     """
     os.system('cls' if os.name == 'nt' else 'clear')
 
 
-
-
 def registration(screen_text):
     """
     Runs the main registration menu loop, allowing the user to view, register, or exit.
-    
+
+    Executa o loop principal do menu de cadastro, permitindo ao usuário visualizar, cadastrar ou sair.
+
     Args:
         screen_text (dict): Dictionary containing all the text strings displayed to the user.
-    
+
     Returns:
         None
     """

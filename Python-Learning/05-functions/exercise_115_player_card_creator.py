@@ -1,12 +1,18 @@
-""" Registers soccer players and creates a formatted card containing their name and goals scored """
+"""
+Registers soccer players and creates a formatted card containing their name and goals scored.
+
+Registra jogadores de futebol e cria uma ficha formatada contendo o nome e os gols marcados.
+"""
 
 import os
 goals_scored = 0
 
 
-def player_card(name = 'unknown', goals = 0):
+def player_card(name='unknown', goals=0):
     """
     Creates a formatted string containing a player's data.
+
+    Cria uma string formatada contendo os dados de um jogador.
 
     Args:
         name (str): The player's name.
@@ -51,8 +57,8 @@ while True:
 
     keep_going = ''
     while True:
-        keep_going = input('\nEnter [s] if you want to continue or enter [n] if you want to stop: ')
-        if keep_going in 'sn':
+        keep_going = input('\nEnter [y] if you want to continue or enter [n] if you want to stop: ')
+        if keep_going in 'yn':
             break
     if keep_going == 'n':
         break

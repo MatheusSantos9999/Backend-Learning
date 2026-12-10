@@ -1,14 +1,21 @@
-""" Generates 7 lists of random numbers and displays each sorted along with its highest value """
+"""
+Generates 7 lists of random numbers and displays each sorted along with its highest value.
+
+Gera 7 listas de números aleatórios e exibe cada uma ordenada junto com seu maior valor.
+"""
 
 from random import randint
 
-def highest (lst):
+
+def highest(lst):
     """
     Sorts a list in descending order and displays it along with its highest value.
 
+    Ordena uma lista em ordem decrescente e a exibe junto com seu maior valor.
+
     Args:
         lst (list): The list of numbers to sort and analyze.
-    
+
     Returns:
         None
     """

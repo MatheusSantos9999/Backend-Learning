@@ -1,4 +1,8 @@
-""" Imports a custom package to read price data with error handling and display a formatted table """
+"""
+Imports a custom package to read price data with error handling and display a formatted table.
+
+Importa um pacote personalizado para ler dados de preço com tratamento de erros e exibir uma tabela formatada.
+"""
 
 from price_read_package import money_reader
 

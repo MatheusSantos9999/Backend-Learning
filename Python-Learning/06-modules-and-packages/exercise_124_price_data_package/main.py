@@ -1,4 +1,8 @@
-""" Imports a custom package to display a formatted summary table of a price and its variations """
+"""
+Imports a custom package to display a formatted summary table of a price and its variations.
+
+Importa um pacote personalizado para exibir uma tabela de resumo formatada de um preço e suas variações.
+"""
 
 from price_package.data import data_functions
 

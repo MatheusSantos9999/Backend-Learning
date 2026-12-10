@@ -1,14 +1,21 @@
-""" Displays a counter with default initial values or a custom range based on user input  """
+"""
+Displays a counter with default initial values or a custom range based on user input.
+
+Exibe um contador com valores iniciais padrão ou um intervalo personalizado com base na entrada do usuário.
+"""
+
 
 def counter(a, b, c):
     """
     Displays a counter, either the default initial counts or a custom range based on the parameters.
 
+    Exibe um contador, seja com as contagens iniciais padrão ou com um intervalo personalizado com base nos parâmetros.
+
     Args:
         a (int): The starting value of the count.
         b (int): The ending value of the count.
         c (int): The step used to increment or decrement the count.
-    
+
     Returns:
         None
     """

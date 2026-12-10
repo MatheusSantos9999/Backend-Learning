@@ -1,9 +1,15 @@
-""" Provides a function to display a formatted price summary table, optionally using a comma as the decimal separator  """
+"""
+Provides a function to display a formatted price summary table, optionally using a comma as the decimal separator.
+
+Fornece uma função para exibir uma tabela de resumo de preço formatada, usando opcionalmente vírgula como separador decimal.
+"""
+
 
 def data_table(price, increase_percentage, decrease_percentage, double, half, increase, decrease, condition):
-
     """
     Creates a table containing the complete summary of a value.
+
+    Cria e exibe uma tabela contendo o resumo completo de um valor.
 
     Args:
         price (float): The original value.

@@ -1,77 +1,81 @@
+"""
+Demonstrates string slicing, analysis, transformation, splitting, and joining methods in Python.
+
+Demonstra fatiamento de strings e métodos de análise, transformação, divisão e junção em Python.
+"""
+
+# STRING SLICING
+
+sentence = "python video course"
+
+# Goes from index 7 to 12 ('video')
+print(sentence[7:12])
+
+# Goes from index 7 to 12, skipping two indexes
+print(sentence[7:12:2])
+
+# Starts at index 0 and goes up to 12
+print(sentence[:12])
+
+# Goes from index 7 to the end
+print(sentence[7:])
+
+# Starts at index 7 and goes to the end, skipping 3 by 3
+print(sentence[7::3])
 
 
-"""  STRING SLICING """
+# STRING ANALYSIS
 
-sentence = "curso em vídeo python"
-""" goes from index 9 to 14 """
-print(sentence[9:14])
-
-""" goes from index 9 to 14, skipping two indexes """
-print(sentence[9:14:2])
-
-""" starts at index 0 and goes up to 14 """
-print(sentence[:14])
-
-""" goes from index 9 to the end """
-print(sentence[9:])
-
-""" starts at index 9 and goes to the end, skipping 3 by 3 """
-print(sentence[9::3])
-
-
-""" STRING ANALYSIS """
-
-""" checks the length of the sentence """
+# Checks the length of the sentence
 len(sentence)
 
-""" counts how many times a certain character appears """
+# Counts how many times a certain character appears
 sentence.count('o')
 
-""" counts occurrences within a slice """
-sentence.count('o',0,13)
+# Counts occurrences within a slice
+sentence.count('o', 0, 13)
 
-""" returns the index where the substring starts (e.g. 'deo' inside 'video') """
+# Returns the index where the substring starts (e.g. 'deo' inside 'video')
 sentence.find('deo')
 
-""" checks whether the word exists in the sentence """
-'curso' in sentence
+# Checks whether the word exists in the sentence
+'course' in sentence
 
 
+# TRANSFORMATION
 
-""" TRANSFORMATION """
+# Replaces 'python' with 'android'
+sentence.replace('python', 'android')
 
-""" replaces 'python' with 'android' """
-sentence.replace('python','android')
-
-""" converts lowercase characters to uppercase """
+# Converts lowercase characters to uppercase
 sentence.upper()
 
-""" converts uppercase characters to lowercase """
+# Converts uppercase characters to lowercase
 sentence.lower()
 
-""" converts all characters to lowercase, keeping only the first one uppercase """
+# Converts all characters to lowercase, keeping only the first one uppercase
 sentence.capitalize()
 
-""" capitalizes each word in the sentence """
+# Capitalizes each word in the sentence
 sentence.title()
 
-""" removes unnecessary whitespace from both sides """
+# Removes unnecessary whitespace from both sides
 sentence.strip()
 
-""" removes whitespace only from the right side """
+# Removes whitespace only from the right side
 sentence.rstrip()
 
-""" removes whitespace only from the left side """
+# Removes whitespace only from the left side
 sentence.lstrip()
 
 
+# SPLITTING
 
-""" SPLITTING """
-""" splits the sentence by whitespace (each word becomes an item in a new list) """
+# Splits the sentence by whitespace (each word becomes an item in a new list)
 sentence.split()
 
 
+# JOINING
 
-""" JOINING """
-""" joins the given character between each character of the sentence """
+# Joins the given character between each character of the sentence
 '-'.join(sentence)
