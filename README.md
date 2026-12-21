@@ -30,7 +30,7 @@ Backend-Learning/
 │   ├── 10-json-and-serialization/   # JSON read/parse/write, custom encoders, HTTP JSON request, and `jlogin` CLI auth demo
 │   ├── 11-libraries/                # Practice with faker, math, num2words, numpy, os, pandas, pickle, random, and time
 │   ├── 12-networking-and-sockets/   # Client-server communication with TCP, UDP, and a multithreaded TCP server
-│   └── 13-sqlalchemy/               # Engine, textual SQL, committing transactions, metadata/models, insert & select
+│   └── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships
 └── Cpp-Learning/                    # Early-stage C++ fundamentals (paused for now — see note below)
     ├── 01-hello-world/
     ├── 02-language-standard/
