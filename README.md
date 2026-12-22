@@ -30,7 +30,7 @@ Backend-Learning/
 │   ├── 10-json-and-serialization/   # JSON read/parse/write, custom encoders, HTTP JSON request, and `jlogin` CLI auth demo
 │   ├── 11-libraries/                # Practice with faker, math, num2words, numpy, os, pandas, pickle, random, and time
 │   ├── 12-networking-and-sockets/   # Client-server communication with TCP, UDP, and a multithreaded TCP server
-│   └── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships
+│   └── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships & loader strategies
 └── Cpp-Learning/                    # Early-stage C++ fundamentals (paused for now — see note below)
     ├── 01-hello-world/
     ├── 02-language-standard/
@@ -72,8 +72,9 @@ I decided to **pause C++ for now** to focus on building depth in a single primar
 - [x] Python Core (syntax, control flow, data structures, functions, modules/packages, error handling, OOP)
 - [x] File I/O, JSON serialization, standard & data libraries (`os`, `numpy`, `pandas`, `pickle`), and Sockets (TCP/UDP)
 - [x] PostgreSQL fundamentals and relational modeling (applied in [PyLedger](https://github.com/MatheusSantos9999/pyledger))
-- [ ] **In progress:** SQLAlchemy 2.0
-- [ ] **Next:** Alembic, `requests`, `pytest`, `collections`, FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
+- [x] SQLAlchemy 2.0 (Core & ORM CRUD, sessions, relationships, and loader strategies)
+- [ ] **In progress:** Alembic
+- [ ] **Next:** `pytest`, `requests`, `collections`, FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
 
 ---
 
