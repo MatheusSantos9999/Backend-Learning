@@ -31,7 +31,7 @@ Backend-Learning/
 │   ├── 11-libraries/                # Practice with faker, math, num2words, numpy, os, pandas, pickle, random, and time
 │   ├── 12-networking-and-sockets/   # Client-server communication with TCP, UDP, and a multithreaded TCP server
 │   ├── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships & loader strategies
-│   └── 14-collections/              # Python standard library container datatypes (defaultdict, Counter, deque)
+│   └── 14-collections/              # Python standard library container datatypes (defaultdict, Counter, deque, namedtuple, ChainMap)
 └── Cpp-Learning/                    # Early-stage C++ fundamentals (paused for now — see note below)
     ├── 01-hello-world/
     ├── 02-language-standard/
@@ -75,8 +75,8 @@ I decided to **pause C++ for now** to focus on building depth in a single primar
 - [x] PostgreSQL fundamentals and relational modeling (applied in [PyLedger](https://github.com/MatheusSantos9999/pyledger))
 - [x] SQLAlchemy 2.0 (Core & ORM CRUD, sessions, relationships, and loader strategies)
 - [x] Alembic (schema migrations, `--autogenerate`, `upgrade`/`downgrade`, `alembic check` — applied in [PyLedger](https://github.com/MatheusSantos9999/pyledger))
-- [ ] **In progress:** `collections` (`defaultdict`, `Counter`, `deque`; next: `namedtuple`, `ChainMap`)
-- [ ] **Next:** `pytest`, FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
+- [x] `collections` (`defaultdict`, `Counter`, `deque`, `namedtuple`, and `ChainMap`)
+- [ ] **In progress / Next:** `pytest`, FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
 
 ---
 
