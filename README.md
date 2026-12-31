@@ -31,7 +31,8 @@ Backend-Learning/
 │   ├── 11-libraries/                # Practice with faker, math, num2words, numpy, os, pandas, pickle, random, and time
 │   ├── 12-networking-and-sockets/   # Client-server communication with TCP, UDP, and a multithreaded TCP server
 │   ├── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships & loader strategies
-│   └── 14-collections/              # Python standard library container datatypes (defaultdict, Counter, deque, namedtuple, ChainMap)
+│   ├── 14-collections/              # Python standard library container datatypes (defaultdict, Counter, deque, namedtuple, ChainMap)
+│   └── 15-pytest/                   # Automated testing with pytest (Get Started, assertions, raises, isolated classes, approx, tmp_path)
 └── Cpp-Learning/                    # Early-stage C++ fundamentals (paused for now — see note below)
     ├── 01-hello-world/
     ├── 02-language-standard/
@@ -76,7 +77,8 @@ I decided to **pause C++ for now** to focus on building depth in a single primar
 - [x] SQLAlchemy 2.0 (Core & ORM CRUD, sessions, relationships, and loader strategies)
 - [x] Alembic (schema migrations, `--autogenerate`, `upgrade`/`downgrade`, `alembic check` — applied in [PyLedger](https://github.com/MatheusSantos9999/pyledger))
 - [x] `collections` (`defaultdict`, `Counter`, `deque`, `namedtuple`, and `ChainMap`)
-- [ ] **In progress / Next:** `pytest`, FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
+- [ ] **In progress:** `pytest` (Get Started completed; next: fixtures, `conftest.py`, `parametrize`, `monkeypatch`)
+- [ ] **Next:** FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
 
 ---
 
@@ -101,4 +103,4 @@ g++ -std=c++17 Cpp-Learning/01-hello-world/main.cpp -o hello_world
 ./hello_world
 ```
 
-*(Optional third-party Python packages used in specific modules: `rich`, `pwinput`, `requests`, `faker`, `num2words`, `numpy`, `pandas`, `openpyxl`, `sqlalchemy`.)*
+*(Optional third-party Python packages used in specific modules: `rich`, `pwinput`, `requests`, `faker`, `num2words`, `numpy`, `pandas`, `openpyxl`, `sqlalchemy`, `pytest`.)*
