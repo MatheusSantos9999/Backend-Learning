@@ -32,7 +32,7 @@ Backend-Learning/
 │   ├── 12-networking-and-sockets/   # Client-server communication with TCP, UDP, and a multithreaded TCP server
 │   ├── 13-sqlalchemy/               # Engine, textual SQL, transactions, metadata/models, Core & ORM CRUD, relationships & loader strategies
 │   ├── 14-collections/              # Python standard library container datatypes (defaultdict, Counter, deque, namedtuple, ChainMap)
-│   └── 15-pytest/                   # Automated testing with pytest (Get Started, assertions, raises, isolated classes, approx, tmp_path)
+│   └── 15-pytest/                   # Automated testing with pytest (Get Started, assertions, raises, ExceptionGroup, approx, xfail, parametrize)
 └── Cpp-Learning/                    # Early-stage C++ fundamentals (paused for now — see note below)
     ├── 01-hello-world/
     ├── 02-language-standard/
@@ -77,7 +77,7 @@ I decided to **pause C++ for now** to focus on building depth in a single primar
 - [x] SQLAlchemy 2.0 (Core & ORM CRUD, sessions, relationships, and loader strategies)
 - [x] Alembic (schema migrations, `--autogenerate`, `upgrade`/`downgrade`, `alembic check` — applied in [PyLedger](https://github.com/MatheusSantos9999/pyledger))
 - [x] `collections` (`defaultdict`, `Counter`, `deque`, `namedtuple`, and `ChainMap`)
-- [ ] **In progress:** `pytest` (Get Started completed; next: fixtures, `conftest.py`, `parametrize`, `monkeypatch`)
+- [ ] **In progress:** `pytest` (Get Started + Assertions/Exceptions completed; next: fixtures, `conftest.py`, `parametrize`, `monkeypatch`)
 - [ ] **Next:** FastAPI, JWT Authentication, Docker, Redis, CI/CD, and applied AI / automation (`n8n` & LLM integrations)
 
 ---
